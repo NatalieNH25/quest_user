@@ -1,0 +1,14 @@
+{
+  "name": "quest-2-user-upload",
+  "version": "1.0.0",
+  "description": "Quest 2 - User Upload using Node.js, Express, and EJS",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}
